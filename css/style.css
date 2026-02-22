@@ -1,0 +1,324 @@
+/* --- ZMIENNE (Industrial Style) --- */
+:root {
+    --primary: #007BFF;    /* Czerwień (Pomoc/Alarm) */
+    --dark: #1a1a1a;       /* Głęboka Czerń (Warsztat) */
+    --grey: #F5F5F5;       /* Jasne tło */
+    --white: #ffffff;
+    --text: #333333;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--text);
+    background-color: var(--white);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Oswald', sans-serif; /* Techniczny, gruby font */
+    text-transform: uppercase;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.highlight { color: var(--primary); }
+
+/* --- PASEK GÓRNY (Kontakt) --- */
+.top-bar {
+    background-color: var(--dark);
+    color: var(--white);
+    padding: 10px 0;
+    font-size: 0.9rem;
+}
+
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contact-item svg { width: 16px; height: 16px; color: var(--primary); }
+
+.phone-btn {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 5px 15px;
+    border-radius: 3px;
+    font-weight: 700;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* --- HERO (Warsztat) --- */
+.hero {
+    background: url('https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'); /* Ciemny warsztat */
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    position: relative;
+}
+
+.logo-hero {
+    align-items: center;
+    max-width: 228px; /* Niech nie będzie gigantyczne */
+    width: 100%;
+    margin-bottom: 15px; /* Odstęp od nagłówka */
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.5)); /* Cień pod logo */
+    filter: brightness(0) invert(1);
+    display: block;        /* Żeby reagowało na margin auto */
+    margin: 0 auto 30px;   /* Góra 0, Boki Auto (Centruj), Dół 30px */
+    max-width: 200px;      /* Nie za wielkie */
+
+}
+.logo-text-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px; /* Dla Hero */
+}
+
+.logo-icon {
+    width: 50px;
+    height: 50px;
+    color: var(--white); /* Biały klucz */
+    background-color: var(--primary); /* Niebieskie tło kółka */
+    padding: 10px;
+    border-radius: 50%; /* Kółko */
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.company-name {
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--white);
+    line-height: 1;
+    font-family: 'Oswald', sans-serif;
+}
+
+.company-sub {
+    font-size: 1rem;
+    color: var(--primary); /* Niebieski dopisek */
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.hero-overlay {
+    background-color: rgba(0,0,0,0.7); /* Mocne przyciemnienie */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    color: var(--white);
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+    color: #ddd;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    color: var(--white);
+    padding: 15px 30px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block;
+    border: 2px solid var(--primary);
+    margin-right: 15px;
+    transition: 0.3s;
+}
+.btn-primary:hover { background-color: transparent; color: var(--primary); }
+
+.btn-outline {
+    border: 2px solid var(--white);
+    color: var(--white);
+    padding: 15px 30px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block;
+    transition: 0.3s;
+}
+.btn-outline:hover { background-color: var(--white); color: var(--dark); }
+
+/* --- USŁUGI (Kafelki) --- */
+.services-section { padding: 80px 0; background-color: var(--grey); text-align: center; }
+.services-section h2 { font-size: 2.5rem; margin-bottom: 50px; }
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: var(--white);
+    padding: 40px 20px;
+    border-bottom: 4px solid var(--primary); /* Pomarańczowy pasek na dole */
+    transition: transform 0.3s;
+}
+.service-card:hover { transform: translateY(-5px); }
+
+.service-card svg {
+    width: 50px;
+    height: 50px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.service-card h3 { font-size: 1.5rem; margin-bottom: 10px; }
+.service-card p { color: #666; font-size: 0.95rem; }
+
+/* --- DLACZEGO MY --- */
+.why-us { padding: 80px 0; }
+.why-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.check-list { list-style: none; margin-top: 30px; }
+.check-list li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+.check-list svg { color: var(--primary); }
+
+.why-image img {
+    width: 100%;           /* Dopasuj do kontenera (diva) */
+    max-width: 428px;      /* Nie szersze niż 500px (to bezpieczna wartość) */
+    height: auto;          /* Zachowaj proporcje (nie rozciągaj w pionie) */
+    border-radius: 10px;   /* Zaokrąglone rogi (ładnie wygląda) */
+    box-shadow: 10px 10px 0px var(--primary); /* Ozdobny cień (pomarańczowy) */
+    display: block;        /* Wyśrodkowanie */
+    margin: 0 auto;        /* Marginesy auto centrują blok */
+}
+
+/* --- STOPKA --- */
+footer { background-color: var(--dark); color: var(--white); padding: 50px 0 20px; }
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+footer h3 {
+    color: var(--primary); /* Biały napis na czarnym tle */
+    font-size: 1.5rem;   /* Trochę większy */
+    margin-bottom: 10px;
+}
+
+.footer-phone {
+    font-size: 2rem;
+    color: var(--primary);
+    font-weight: 700;
+    text-decoration: none;
+    display: block;
+    margin-top: 15px;
+    font-family: 'Oswald', sans-serif;
+}
+
+footer-phone svg {
+    width: 32px;
+    height: 32px;
+    margin-right: 15px;
+    vertical-align: middle;
+    color: var(--primary); /* Pomarańczowy */
+}
+
+.area-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+    color: #ccc; /* Jasnoszary na ciemnym tle */
+}
+
+.area-info svg {
+    color: var(--primary); /* Niebieski */
+    width: 20px;
+    height: 20px;
+}
+
+.map-placeholder {
+    height: 250px;
+    background: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+}
+.map-container {
+    width: 100%;
+    height: 300px; /* Wysokość mapy */
+    border-radius: 10px; /* Zaokrąglone rogi (wygląda nowocześnie) */
+    overflow: hidden; /* Żeby mapa nie wystawała */
+    border: 3px solid var(--primary); /* Pomarańczowa ramka - pasuje do stylu! */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4); /* Cień */
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+
+.image-caption {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 18px;
+    font-style: italic;
+}
+
+
+.copyright { text-align: center; border-top: 1px solid #333; padding-top: 20px; font-size: 0.8rem; color: #777; }
+
+/* --- MOBILE --- */
+@media (max-width: 768px) {
+    .top-bar .container { flex-direction: column; gap: 10px; text-align: center; }
+    .hero h1 { font-size: 2.5rem; }
+    .hero-buttons { display: flex; flex-direction: column; gap: 15px; }
+    .why-grid { grid-template-columns: 1fr; }
+    .why-image { order: -1; }
+    .footer-content { grid-template-columns: 1fr; text-align: center; }
+    .why-image img {
+        max-width: 400px; /* Na telefonie może być ciut szersze */
+    }
+}
