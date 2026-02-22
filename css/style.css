@@ -313,7 +313,11 @@ footer-phone svg {
 /* --- MOBILE --- */
 @media (max-width: 768px) {
     .top-bar .container { flex-direction: column; gap: 10px; text-align: center; }
-    .hero h1 { font-size: 2.5rem; }
+    .hero h1 {
+        font-size: 1.8rem; /* Było pewnie 2.5rem lub 3.5rem */
+        line-height: 1.2;
+        margin-bottom: 15px;
+    }
     .hero-buttons { display: flex; flex-direction: column; gap: 15px; }
     .why-grid { grid-template-columns: 1fr; }
     .why-image { order: -1; }
@@ -350,5 +354,6 @@ footer-phone svg {
     box-sizing: border-box; /* Ważne! Żeby padding nie powiększał przycisku */
     }
 }
+
 
 
