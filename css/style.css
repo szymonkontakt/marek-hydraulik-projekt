@@ -321,4 +321,8 @@ footer-phone svg {
     .why-image img {
         max-width: 400px; /* Na telefonie może być ciut szersze */
     }
+    .area-info {
+        justify-content: center; /* Wyśrodkuj na telefonie */
+    }
+
 }
