@@ -324,5 +324,25 @@ footer-phone svg {
     .area-info {
         justify-content: center; /* Wyśrodkuj na telefonie */
     }
+    .logo-text-container {
+        flex-direction: column; /* Ustaw ikonę nad tekstem */
+        gap: 5px;
+        margin-bottom: 20px;
+    }
+
+    .logo-icon {
+        width: 40px; /* Mniejsza ikona */
+        height: 40px;
+    }
+
+    .company-name {
+        font-size: 1.5rem; /* Mniejszy napis */
+        text-align: center;
+    }
+    
+    .company-sub {
+        text-align: center;
+    }
 
 }
+
