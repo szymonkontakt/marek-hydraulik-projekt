@@ -325,6 +325,7 @@ footer-phone svg {
         justify-content: center; /* Wyśrodkuj na telefonie */
     }
     .logo-text-container {
+        margin-top: 20px; /* Odstęp od góry */
         flex-direction: column; /* Ustaw ikonę nad tekstem */
         gap: 5px;
         margin-bottom: 20px;
@@ -343,6 +344,11 @@ footer-phone svg {
     .company-sub {
         text-align: center;
     }
-
+    .btn-primary, .btn-outline {
+    width: 100%;
+    max-width: 280px; /* Stała szerokość dla obu */
+    box-sizing: border-box; /* Ważne! Żeby padding nie powiększał przycisku */
+    }
 }
+
 
